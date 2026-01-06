@@ -1,0 +1,62 @@
+.group_overly span{position:absolute;width:6px;height:6px;right:45%;top:40px;background:-webkit-gradient(linear,left top,right top,from(var(--tj-theme-primary)),color-stop(110.61%,var(--tj-theme-secondary)));background:linear-gradient(90deg,var(--tj-theme-primary) 0,var(--tj-theme-secondary) 110.61%);border-radius:50%;-webkit-animation:services-triangle 5s linear infinite alternate;animation:services-triangle 5s linear infinite alternate}
+.group_overly span:nth-child(2){width:16px;height:16px;left:5%;top:100px;z-index:-1;-webkit-animation:services-triangle 6s linear infinite alternate;animation:services-triangle 6s linear infinite alternate}
+.group_overly span:nth-child(3){width:35px;height:35px;right:10%;bottom:35%;top:auto;z-index:-1;-webkit-animation:services-triangle 7s linear infinite alternate;animation:services-triangle 7s linear infinite alternate}
+.group_overly span:nth-child(4){width:10px;height:10px;left:10%;bottom:32%;top:auto;z-index:-1;-webkit-animation:services-triangle 8s linear infinite alternate;animation:services-triangle 8s linear infinite alternate}
+.group_overly span:nth-child(5){width:10px;height:10px;right:30%;bottom:0;top:auto;z-index:-1;-webkit-animation:services-triangle 9s linear infinite alternate;animation:services-triangle 9s linear infinite alternate}
+@keyframes slide-har{
+0%{transform:translateX(0)}
+100%{transform:translateX(-100%)}
+}
+@keyframes slide-har-revers{
+100%{transform:translateX(0)}
+0%{transform:translateX(-100%)}
+}
+@keyframes rotateImg5{
+0%{transform:rotate(0)}
+100%{transform:rotate(-360deg)}
+}
+@keyframes stroke{
+0%{stroke-dashoffset:25%;stroke-dasharray:0 50%;stroke-width:1}
+100%{stroke-dashoffset:100%;stroke-dasharray:100% 0;stroke-width:1}
+}
+@keyframes pulsate{
+0%{transform:translate(-50%,-50%) scale(1)}
+50%{transform:translate(-50%,-50%) scale(1.05)}
+100%{transform:translate(-50%,-50%) scale(1)}
+}
+@keyframes wave-animation{
+0%{transform:rotate(0)}
+10%{transform:rotate(14deg)}
+20%{transform:rotate(-8deg)}
+30%{transform:rotate(14deg)}
+40%{transform:rotate(-4deg)}
+50%{transform:rotate(10deg)}
+60%{transform:rotate(0)}
+100%{transform:rotate(0)}
+}
+@keyframes services-triangle{
+0%{-webkit-transform:rotate(0) translateX(-50px);-moz-transform:rotate(0) translateX(-50px);-ms-transform:rotate(0) translateX(-50px);transform:rotate(0) translateX(-50px)}
+100%{-webkit-transform:rotate(360deg) translateY(100px);-moz-transform:rotate(360deg) translateY(100px);-ms-transform:rotate(360deg) translateY(100px);transform:rotate(360deg) translateY(100px)}
+}
+@keyframes lefttoright {0% {left: 0}100% { left: -50px}}
+
+@keyframes up-down-move{
+0%{-webkit-transform:translateY(-20px);-ms-transform:translateY(-20px);transform:translateY(-20px)}
+100%{-webkit-transform:translateY(20px);-ms-transform:translateY(20px);transform:translateY(20px)}
+}
+@keyframes up-down-move6{
+0%{transform:translateY(-25px)}
+100%{transform:translateY(25px)}
+}
+@keyframes lefttoright{
+0%{left:0}
+100%{left:-50px}
+}
+@keyframes blink{
+0%{box-shadow:0 0 0 0 #fff}
+100%{box-shadow:0 0 0 8px #ffffff85}
+}
+@keyframes pulsing{to{box-shadow:0 0 0 10px rgba(232,76,61,0)}}
+@keyframes scroll{0%{transform:translateX(0%)}100%{transform:translateX(-100%)}}
+@keyframes beat{0%{transform:rotate(0)}50%{transform:rotate(20deg)}100%{transform:rotate(0)}}
+@keyframes wave{0%,100%{transform:translateY(0) scale(1);color:white}50%{transform:translateY(-30px) scale(1.2);color:var(--tj-theme-primary)}}
